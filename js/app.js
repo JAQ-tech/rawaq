@@ -73,7 +73,9 @@
     $('#stat-live').textContent=s.apps.filter(function(a){return a.status!=='soon'}).length;
     $('#stat-cats').textContent=D.categories.length;
     $('#school-name').textContent=s.name;
-    $('#school-stage').textContent=s.stage;
+    
+    var pe=$('#school-principal');
+    if(pe){pe.classList.toggle('hidden',!s.principal);$('#principal-name').textContent=s.principal||''}
   }
 
   function schools(){
