@@ -146,6 +146,18 @@ window.RAWAQ={
         "by": "يعقوب المعمري"
       },
       {
+        "id": "ufuq",
+        "name": "أُفُق",
+        "desc": "مكتبة إلكترونية للاختبارات النهائية لطلبة الصفوف السابع والثامن والتاسع؛ الجداول والاختبارات بصيغة PDF في مكان واحد.",
+        "url": "https://ufuq-balaj.lovable.app/",
+        "cat": "learn",
+        "aud": "للطلاب",
+        "icon": "horizon",
+        "status": "available",
+        "tag": "",
+        "by": "عبدالله البريكي"
+      },
+      {
         "id": "news",
         "name": "جريدة بلج",
         "desc": "صحيفة المدرسة الرقمية: الأخبار والمقالات والزاوية العلمية.",
@@ -191,6 +203,7 @@ window.RAWAQ_ICONS={
   waves:'<path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>',
   calendar:'<path d="M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M4 10h16"/><path d="M8 3v4M16 3v4"/><path d="M8 14h2M14 14h2M8 17h2"/>',
   visitor:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/>',
+  horizon:'<path d="M3 18h18"/><path d="M7 18a5 5 0 0 1 10 0"/><path d="M12 6v2.5M5.6 9.1l1.6 1.6M18.4 9.1l-1.6 1.6M2.5 13.5H5M19 13.5h2.5"/>',
   search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
   arrow:'<path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/>',
   clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
