@@ -22,7 +22,8 @@ window.RAWAQ={
         "aud": "للإدارة والمعلمين",
         "icon": "swap",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "khuruj",
@@ -33,7 +34,8 @@ window.RAWAQ={
         "aud": "للإدارة وأولياء الأمور",
         "icon": "door",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "riyadah",
@@ -44,7 +46,8 @@ window.RAWAQ={
         "aud": "للإدارة ومعلمي التربية البدنية",
         "icon": "shirt",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "timetable",
@@ -55,7 +58,8 @@ window.RAWAQ={
         "aud": "للإدارة والمعلمين",
         "icon": "calendar",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يونس البريكي"
       },
       {
         "id": "zaer",
@@ -66,7 +70,8 @@ window.RAWAQ={
         "aud": "للإدارة والمعلمين",
         "icon": "visitor",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يونس البريكي"
       },
       {
         "id": "jisr",
@@ -77,7 +82,8 @@ window.RAWAQ={
         "aud": "للإدارة والمعلمين",
         "icon": "monitor",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "manhal",
@@ -88,7 +94,8 @@ window.RAWAQ={
         "aud": "للإدارة والمعلمين",
         "icon": "book",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "mukhtabar",
@@ -99,7 +106,8 @@ window.RAWAQ={
         "aud": "للإدارة والمعلمين",
         "icon": "flask",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "moallem-ai",
@@ -110,7 +118,8 @@ window.RAWAQ={
         "aud": "للطلاب والمعلمين",
         "icon": "ai",
         "status": "soon",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "muhaffiz",
@@ -121,7 +130,8 @@ window.RAWAQ={
         "aud": "للطلاب",
         "icon": "quran",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "calc",
@@ -132,7 +142,8 @@ window.RAWAQ={
         "aud": "للطلاب والمعلمين",
         "icon": "calc",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       },
       {
         "id": "news",
@@ -143,7 +154,8 @@ window.RAWAQ={
         "aud": "للجميع",
         "icon": "news",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "هلال آل عبد السلام"
       },
       {
         "id": "madd",
@@ -154,7 +166,8 @@ window.RAWAQ={
         "aud": "للجميع",
         "icon": "waves",
         "status": "available",
-        "tag": ""
+        "tag": "",
+        "by": "يعقوب المعمري"
       }
     ]
     }

@@ -23,8 +23,11 @@
     var chip=soon?'<span class="chip c-chip chip-soon"><span class="h-1.5 w-1.5 rounded-full bg-gold-500"></span>قريباً</span>':'<span class="chip c-chip chip-on"><span class="h-1.5 w-1.5 rounded-full bg-brand-500"></span>متاح</span>';
     var tag=a.tag?'<span class="rounded-md bg-slate-100 px-1.5 py-0.5 text-[11px] font-bold text-slate-600 dark:bg-white/10 dark:text-slate-300" dir="ltr">'+esc(a.tag)+'</span>':'';
     var foot=soon
-      ?'<span class="c-foot mt-auto flex items-center gap-1.5 pt-1 text-sm font-bold text-slate-400 dark:text-slate-500">'+svg('clock','h-4 w-4')+'سيُتاح قريباً</span>'
-      :'<span class="c-foot mt-auto flex items-center gap-1.5 pt-1 text-sm font-bold text-brand-700 dark:text-brand-300">فتح التطبيق<span class="transition group-hover:-translate-x-1">'+svg('arrow','h-4 w-4')+'</span></span>';
+      ?'<span class="c-foot flex items-center gap-1.5 text-sm font-bold text-slate-400 dark:text-slate-500">'+svg('clock','h-4 w-4')+'سيُتاح قريباً</span>'
+      :'<span class="c-foot flex items-center gap-1.5 text-sm font-bold text-brand-700 dark:text-brand-300">فتح التطبيق<span class="transition group-hover:-translate-x-1">'+svg('arrow','h-4 w-4')+'</span></span>';
+    var by=(a.by||'').trim();
+    var credit=by?'<span class="c-credit flex shrink-0 flex-col items-end text-left leading-tight"><span class="c-credit-l whitespace-nowrap text-[10px] font-medium text-slate-400 dark:text-slate-400">برمجة وتصميم</span><span class="c-credit-n whitespace-nowrap text-[11px] font-semibold text-gold-600 dark:text-gold-300">'+esc(by)+'</span></span>':'';
+    foot='<span class="c-footrow mt-auto flex items-end justify-between gap-1.5 pt-1">'+foot+credit+'</span>';
     var inner='<div class="c-head flex items-start gap-3">'
       +'<span class="tile c-tile bg-gradient-to-br '+cat.tone+(soon?' opacity-60':'')+'">'+svg(a.icon,'c-ico h-7 w-7')+'</span>'
       +'<div class="min-w-0 flex-1"><div class="flex flex-wrap items-center gap-x-2 gap-y-1"><h3 class="c-title text-lg font-extrabold leading-tight text-brand-900 dark:text-white">'+esc(a.name)+'</h3>'+tag+'</div>'
