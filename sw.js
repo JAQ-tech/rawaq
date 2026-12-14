@@ -1,4 +1,4 @@
-var V='rawaq-v7';
+var V='rawaq-v8';
 var FILES=['./','index.html','css/app.css','js/apps.js','js/app.js','js/theme.js','assets/icon.svg','assets/mark.svg','assets/pattern.svg','assets/logos/school-logo.jpg','assets/logos/oman-vision-2040.png','assets/logos/moe-logo.jpg','fonts/t400.woff2','fonts/t500.woff2','fonts/t700.woff2','fonts/t800.woff2','manifest.webmanifest'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(V).then(function(c){return c.addAll(FILES)}).then(function(){return self.skipWaiting()}));
