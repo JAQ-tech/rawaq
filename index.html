@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>رِوَاق — بوابة تطبيقات مدرسة بلج بن عقبة الفراهيدي</title>
+<meta name="description" content="رِوَاق: بوابة واحدة تقودك إلى جميع تطبيقات مدرسة بلج بن عقبة الفراهيدي للبنين في سلطنة عُمان.">
+<meta name="theme-color" content="#0a3d2d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_OM">
+<meta property="og:title" content="رِوَاق — بوابة تطبيقات المدرسة">
+<meta property="og:description" content="الرواق الذي تُفتح منه أبواب التعلّم: كل تطبيقات مدرسة بلج بن عقبة الفراهيدي في مكان واحد.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/t700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:right-3 focus:top-3 focus:z-50 focus:rounded-xl focus:bg-white focus:px-4 focus:py-2 focus:font-bold focus:text-brand-900">تخطّي إلى المحتوى</a>
+
+<header class="relative isolate overflow-hidden bg-gradient-to-b from-brand-950 via-brand-900 to-brand-800 pb-24 pt-5 text-white sm:pb-28">
+  <div class="hero-arches pointer-events-none absolute inset-0 -z-10" aria-hidden="true"></div>
+  <div class="hero-glow pointer-events-none absolute inset-0 -z-10" aria-hidden="true"></div>
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="mb-5 flex items-center justify-between gap-3">
+      <span class="rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-gold-300 ring-1 ring-white/15 sm:text-sm">سلطنة عُمان · وزارة التربية والتعليم</span>
+      <button id="theme" type="button" class="grid h-10 w-10 place-items-center rounded-full bg-white/10 ring-1 ring-white/20 transition hover:bg-white/20" aria-label="تبديل المظهر"></button>
+    </div>
+
+    <div class="logo-band" role="group" aria-label="شعارات">
+      <img src="assets/logos/school-logo.jpg" alt="شعار مدرسة بلج بن عقبة الفراهيدي" width="362" height="420" decoding="async">
+      <img src="assets/logos/oman-vision-2040.png" alt="رؤية عُمان 2040" width="488" height="250" decoding="async">
+      <img src="assets/logos/moe-logo.jpg" alt="وزارة التربية والتعليم" width="313" height="420" decoding="async">
+    </div>
+
+    <div class="mx-auto mt-9 max-w-3xl text-center">
+      <img src="assets/mark.svg" alt="" width="84" height="84" class="mx-auto mb-3 h-16 w-16 animate-drift sm:h-20 sm:w-20" aria-hidden="true">
+      <h1 class="text-6xl font-extrabold leading-tight tracking-tight sm:text-7xl">رِوَاق</h1>
+      <p class="mx-auto mt-3 max-w-xl text-lg font-medium leading-8 text-brand-100 sm:text-xl sm:leading-9">الرواق الذي تُفتح منه أبواب التعلّم؛ بوابة واحدة، وكل تطبيقات المدرسة خلفها.</p>
+      <p class="mt-4 text-sm font-bold text-gold-300 sm:text-base"><span id="school-name"></span> <span class="opacity-60">·</span> <span id="school-stage"></span></p>
+      <select id="school-pick" class="mx-auto mt-3 hidden rounded-xl bg-white/10 px-3 py-2 text-sm font-bold text-white ring-1 ring-white/20" aria-label="اختيار المدرسة"></select>
+      <dl class="mx-auto mt-7 grid max-w-md grid-cols-3 gap-3 text-center">
+        <div class="rounded-2xl bg-white/10 px-2 py-3 ring-1 ring-white/15"><dd id="stat-apps" class="text-2xl font-extrabold">0</dd><dt class="text-xs text-brand-100 sm:text-sm">تطبيقاً</dt></div>
+        <div class="rounded-2xl bg-white/10 px-2 py-3 ring-1 ring-white/15"><dd id="stat-live" class="text-2xl font-extrabold">0</dd><dt class="text-xs text-brand-100 sm:text-sm">متاحاً الآن</dt></div>
+        <div class="rounded-2xl bg-white/10 px-2 py-3 ring-1 ring-white/15"><dd id="stat-cats" class="text-2xl font-extrabold">0</dd><dt class="text-xs text-brand-100 sm:text-sm">أقسام</dt></div>
+      </dl>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="mx-auto -mt-9 max-w-6xl px-4 pb-16 sm:px-6">
+  <div class="relative z-10 rounded-3xl bg-white p-3 shadow-lift ring-1 ring-brand-900/10 dark:bg-ink-800 dark:ring-white/10 sm:p-4">
+    <label for="search" class="sr-only">ابحث عن تطبيق</label>
+    <div class="relative">
+      <span id="s-ico" class="pointer-events-none absolute inset-y-0 right-4 flex items-center text-brand-600 dark:text-brand-300"></span>
+      <input id="search" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="ابحث عن تطبيق… مثل: حجز، احتياط، كيمياء" class="w-full rounded-2xl border-0 bg-brand-50 py-3.5 pe-12 ps-12 text-base font-medium text-brand-950 placeholder:text-slate-400 focus:ring-2 focus:ring-gold-500 dark:bg-ink-900 dark:text-white [&::-webkit-search-cancel-button]:hidden">
+      <button id="clear" type="button" class="absolute inset-y-0 left-3 my-auto hidden h-8 w-8 rounded-full text-slate-500 hover:bg-slate-200/70 dark:hover:bg-white/10" aria-label="مسح البحث">✕</button>
+    </div>
+    <div class="mt-3 flex flex-wrap items-center justify-between gap-3">
+      <div id="cats" class="flex flex-wrap gap-2" role="group" aria-label="تصفية حسب القسم"></div>
+      <p class="text-sm font-bold text-slate-500 dark:text-slate-400" aria-live="polite"><span id="count"></span></p>
+    </div>
+  </div>
+
+  <div id="sections"></div>
+
+  <div id="empty" class="mt-14 hidden rounded-3xl border border-dashed border-brand-900/20 bg-white/60 px-6 py-14 text-center dark:border-white/20 dark:bg-ink-800/60">
+    <p class="text-xl font-extrabold text-brand-900 dark:text-white">لا توجد نتائج مطابقة</p>
+    <p class="mt-2 text-slate-500 dark:text-slate-400">جرّب كلمة أخرى أو اختر «الكل» من الأقسام.</p>
+  </div>
+</main>
+
+<footer class="border-t border-brand-900/10 bg-white py-8 text-center dark:border-white/10 dark:bg-ink-800">
+  <div class="mx-auto max-w-6xl px-4">
+    <img src="assets/mark.svg" alt="" width="40" height="40" class="mx-auto mb-2 h-10 w-10 opacity-90" aria-hidden="true">
+    <p class="font-extrabold text-brand-900 dark:text-white">رِوَاق · منظومة تطبيقات مدرسة بلج بن عقبة الفراهيدي للبنين</p>
+    <p class="mt-2 text-sm font-medium text-slate-600 dark:text-slate-300">برمجة وتصميم الاستاذ يعقوب المعمري – ‎+96895537497</p>
+  </div>
+</footer>
+
+<script src="js/apps.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
